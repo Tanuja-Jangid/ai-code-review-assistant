@@ -1,0 +1,7 @@
+Agentic AI is an approach where AI systems can plan, use tools, and complete multi-step tasks toward a goal.
+A research assistant can break a large question into smaller tasks, search trusted sources, summarize findings, and recommend actions.
+Businesses can use AI agents to improve customer support, document analysis, market research, sales intelligence, and workflow automation.
+A successful AI implementation requires good data quality, clear objectives, user feedback, and human oversight.
+Retrieval augmented generation improves response reliability by grounding answers in trusted documents.
+AI adoption should begin with a small proof of concept before moving into production.
+Confidence scoring helps users understand how strong the retrieved evidence is.
